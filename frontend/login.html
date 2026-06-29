@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Management System</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container vh-100 d-flex justify-content-center align-items-center">
+
+        <div class="card shadow p-4 login-card">
+
+            <h2 class="text-center mb-4">
+                Employee Management System
+            </h2>
+
+            <form id="loginForm">
+
+                <div class="mb-3">
+
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        class="form-control"
+                        required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label>Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        class="form-control"
+                        required>
+
+                </div>
+
+                <button
+                    class="btn btn-primary w-100">
+
+                    Login
+
+                </button>
+
+            </form>
+
+            <p
+                id="message"
+                class="text-danger text-center mt-3">
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

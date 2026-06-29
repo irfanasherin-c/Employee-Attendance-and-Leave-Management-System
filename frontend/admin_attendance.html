@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Today's Attendance</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+    <div class="container-fluid">
+
+        <span class="navbar-brand">
+
+            Employee Management System
+
+        </span>
+
+        <a
+            href="admin_dashboard.html"
+            class="btn btn-light">
+
+            Dashboard
+
+        </a>
+
+    </div>
+
+</nav>
+
+<div class="container mt-5">
+
+    <h2 class="mb-4">
+
+        📅 Today's Attendance
+
+    </h2>
+
+    <table class="table table-bordered table-hover">
+
+        <thead class="table-dark">
+
+            <tr>
+
+                <th>Employee</th>
+
+                <th>Date</th>
+
+                <th>Check In</th>
+
+                <th>Check Out</th>
+                 <th>Status</th>
+
+
+            </tr>
+
+        </thead>
+
+        <tbody id="attendanceTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/admin_attendance.js"></script>
+
+</body>
+
+</html>

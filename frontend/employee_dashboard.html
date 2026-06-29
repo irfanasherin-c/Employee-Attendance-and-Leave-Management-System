@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Dashboard</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+    <div class="container-fluid">
+
+        <span class="navbar-brand">
+
+            Employee Management System
+
+        </span>
+
+        <button
+            id="logoutBtn"
+            class="btn btn-danger">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</nav>
+
+<div class="container mt-5">
+
+    <h2 id="welcomeMessage">
+
+        Welcome 👋
+
+    </h2>
+
+    <!-- Employee Dashboard Statistics -->
+    <div class="row mt-4 mb-4">
+
+        <div class="col-md-3 mb-3">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <h6>
+
+                        📅 Present Days
+
+                    </h6>
+
+                    <h2 id="presentDays">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3 mb-3">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <h6>
+
+                        ⏰ Late Days
+
+                    </h6>
+
+                    <h2 id="lateDays">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3 mb-3">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <h6>
+
+                        ✅ Approved Leaves
+
+                    </h6>
+
+                    <h2 id="approvedLeaves">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3 mb-3">
+
+            <div class="card shadow">
+
+                <div class="card-body text-center">
+
+                    <h6>
+
+                        📝 Pending Leaves
+
+                    </h6>
+
+                    <h2 id="pendingLeaves">
+
+                        0
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="row mt-4">
+
+        <div class="col-md-4 mb-3">
+
+            <button
+                class="btn btn-primary w-100"
+                onclick="checkIn()">
+
+                Check In
+
+            </button>
+
+        </div>
+
+        <div class="col-md-4 mb-3">
+
+            <button
+                class="btn btn-warning w-100"
+                onclick="checkOut()">
+
+                Check Out
+
+            </button>
+
+        </div>
+
+        <div class="col-md-4 mb-3">
+
+            <button
+                class="btn btn-success w-100"
+                onclick="viewAttendance()">
+
+                Attendance History
+
+            </button>
+
+        </div>
+
+        <div class="col-md-4 mb-3">
+
+            <button
+                class="btn btn-info w-100"
+                onclick="window.location.href='apply_leave.html'">
+
+                Apply Leave
+
+            </button>
+
+        </div>
+
+        <div class="col-md-4 mb-3">
+
+            <button
+                class="btn btn-secondary w-100"
+                onclick="window.location.href='leave_history.html'">
+
+                Leave History
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/employee.js"></script>
+
+</body>
+
+</html>
